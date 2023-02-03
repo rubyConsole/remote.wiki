@@ -8,3 +8,6 @@ rails new remote
 ```
 cd remote
 ```
+```
+ruby bin/rails generate controller Remote index --skip-routes
+```
